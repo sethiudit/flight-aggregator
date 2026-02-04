@@ -1,4 +1,4 @@
-# Flight Aggregator (MMT-style)
+# Flight Aggregator
 
 Backend that aggregates flight results from multiple airlines **concurrently** and returns combined results—like a MakeMyTrip search panel for a given day.
 
