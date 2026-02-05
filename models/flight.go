@@ -4,16 +4,16 @@ import "time"
 
 // Flight represents a single flight offer from an airline.
 type Flight struct {
-	ID            string    `json:"id"`
-	Airline       string    `json:"airline"`
-	FlightNumber  string    `json:"flight_number"`
-	Origin        string    `json:"origin"`
-	Destination   string    `json:"destination"`
-	DepartureTime time.Time `json:"departure_time"`
-	ArrivalTime   time.Time `json:"arrival_time"`
-	Price         float64   `json:"price"`
-	Currency      string    `json:"currency"`
-	SeatsLeft     int       `json:"seats_left"`
+	ID            string    `json:"id" xml:"id"`
+	Airline       string    `json:"airline" xml:"airline"`
+	FlightNumber  string    `json:"flight_number" xml:"flight_number"`
+	Origin        string    `json:"origin" xml:"origin"`
+	Destination   string    `json:"destination" xml:"destination"`
+	DepartureTime time.Time `json:"departure_time" xml:"departure_time"`
+	ArrivalTime   time.Time `json:"arrival_time" xml:"arrival_time"`
+	Price         float64   `json:"price" xml:"price"`
+	Currency      string    `json:"currency" xml:"currency"`
+	SeatsLeft     int       `json:"seats_left" xml:"seats_left"`
 }
 
 // SearchRequest is the user's search criteria.
